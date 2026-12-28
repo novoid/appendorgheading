@@ -1,6 +1,6 @@
 [project]
 name = "appendorgheading"
-version = "2026.03.01.1"
+version = "2026.12.28.1"
 description = "Append a new Org mode heading to an existing Org mode file"
 readme = { file = "README.org", content-type = "text/plain" }
 #readme = "README.org"
@@ -43,7 +43,7 @@ dev = [
 Homepage = "https://github.com/novoid/appendorgheading"
 
 [project.scripts]
-guessfilename = "appendorgheading:main"
+appendorgheading = "appendorgheading:main"
 
 [[tool.uv.index]]
 name = "appendorgheading"

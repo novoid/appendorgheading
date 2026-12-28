@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-PROG_VERSION = "Time-stamp: <2025-02-06 19:31:53 vk>"
+PROG_VERSION = "Time-stamp: <2026-12-28 11:53:06 vk>"
 
 # TODO:
 # - fix parts marked with «FIXXME»
